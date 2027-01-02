@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1323-maximum-69-number](https://github.com/rajyavardhan9392/Leetcode/tree/master/1323-maximum-69-number) |
 | [1360-number-of-days-between-two-dates](https://github.com/rajyavardhan9392/Leetcode/tree/master/1360-number-of-days-between-two-dates) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/rajyavardhan9392/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/rajyavardhan9392/Leetcode/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [2427-number-of-common-factors](https://github.com/rajyavardhan9392/Leetcode/tree/master/2427-number-of-common-factors) |
 | [2469-convert-the-temperature](https://github.com/rajyavardhan9392/Leetcode/tree/master/2469-convert-the-temperature) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/rajyavardhan9392/Leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/rajyavardhan9392/Leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/rajyavardhan9392/Leetcode/tree/master/0118-pascals-triangle) |
 | [1137-n-th-tribonacci-number](https://github.com/rajyavardhan9392/Leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/rajyavardhan9392/Leetcode/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 ## Memoization
 |  |
 | ------- |
